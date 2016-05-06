@@ -5,7 +5,7 @@
 Since we are on a very tight deadline for V1 currently 23rd of May. We would be so happy for contributions from everyone on the following topics:
 
 1. **Localization:** We would encourage so much Pull Requests for new localization and/or fix for existing localizations.
-2. **Testing:** It would be great if you could give us your UDID of your iPhone/iPad device for testing internal releases. Please send it to quran.ios@varaw.com
+2. **Testing:** It would be great if you could give us your UDID of your iPhone/iPad device for testing internal releases. Please send it to ios@quran.com
 3. **Bugs:** You are more than welcome to create PRs to fix bugs.
 4. **Design:** If you are a designer and have better icons, images or even a better theme and color scheme, please let us know.
 
@@ -26,4 +26,4 @@ No deadline set yet for V2 yet. Accordingly, you are very welcome to work on big
 
 ## Contact
 
-E-mail: quran.ios@varaw.com
+E-mail: ios@quran.com
