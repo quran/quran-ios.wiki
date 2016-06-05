@@ -2,16 +2,16 @@
 
 There are many things you can help us with.
 
-## Localization
+#### Localization
 We would encourage so much Pull Requests for new localization and/or fix for existing localizations.
 
-## Testing
+#### Testing
 It would be great if you could send an e-mail to ios@quran.com then we will notify you for beta builds and you can then help us find bugs before going live.
 
-## Design
+#### Design
 If you are a designer and have better icons, images or even a better theme and color scheme, please let us know.
 
-## Code
+#### Code
 It would be great to contribute to the project by adding new features or fix existing bugs.
 
 If you're implementing a new feature, it would be great if you could create a PR for the designed classes before starting implementing them so that
