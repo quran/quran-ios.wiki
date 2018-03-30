@@ -2,15 +2,16 @@ I would like to explain the difference between **Fataha** (فَ) and **Kasra** (
 
 Few non-Arabic speaking people are only used to the writing of the Uthmani script of the Quran. Which we use in the Arabic view in the app. But if you switched to the translation view, you get a different font and that font renders Kasra with Shaddah differently than what the people are used to in the Uthmani script. They think it is a fataha not a kasra.
 
-Let's look at an example to illustrate. So the Uthmani script used to write kasra with shaddah is ![shaddah with kasrah uthmani](https://user-images.githubusercontent.com/5665498/38066660-06260ddc-32d7-11e8-97cf-deb794b80e7f.png) while in the font we are using in the translation view renders the shaddah with kasra as in ![shaddah with kasrah](https://user-images.githubusercontent.com/5665498/38066819-bb7816e4-32d7-11e8-93db-1feafa2c25f2.png) so let's also look at the fatah with kasrah in the translation font ![shaddah with fatah](https://user-images.githubusercontent.com/5665498/38066899-09154eb2-32d8-11e8-8aca-6bd7ab541272.png). So the difference is that the kasrah is written under the shaddah instead of under the letter itself and fatah is written above the shaddah. That's a totally valid way to write kasrah with shaddah. As a matter of fact the font that github is using here does the same and almost all Arabic fonts do that. Let me summarize the differences in this table
+Let's look at an example to illustrate. So the Uthmani script used to write kasra with shaddah is ![shaddah with kasrah uthmani](https://user-images.githubusercontent.com/5665498/38121523-d4891f18-339d-11e8-914e-c1ae08acb0e0.png) while in the font we are using in the translation view renders the shaddah with kasra as in ![shaddah with kasrah](https://user-images.githubusercontent.com/5665498/38121525-d4ac9506-339d-11e8-882a-9f2b09ccc089.png) so let's also look at the fataha with kasrah in the translation font ![shaddah with fataha](https://user-images.githubusercontent.com/5665498/38121524-d499e6b8-339d-11e8-987e-da1a984c64db.png). So the difference is that **the kasrah is written under the shaddah instead of under the letter** itself and fataha is written above the shaddah. That's a totally valid way to write kasrah with shaddah.
 
-| Table      | Quran Uthmani | Translation Font  | Github font |
-| ---------- |:-------------:| -----:|--- |
-| Fatah      | ![shaddah with kasrah uthmani](https://user-images.githubusercontent.com/5665498/38066660-06260ddc-32d7-11e8-97cf-deb794b80e7f.png) | ![shaddah with kasrah](https://user-images.githubusercontent.com/5665498/38066819-bb7816e4-32d7-11e8-93db-1feafa2c25f2.png)  | |  |
-| Kasra      | aa      |   $12 |--- |
+Let me summarize the differences in the following table:
 
+| Table      | Quran Uthmani | Translation Font|
+|:-----------|:-------------:|:---------------:|
+|Fataha      | ![Shaddah with fataha](https://user-images.githubusercontent.com/5665498/38121852-c260fb42-339f-11e8-82f8-364b47277d43.png) |  ![shaddah with fataha](https://user-images.githubusercontent.com/5665498/38121524-d499e6b8-339d-11e8-987e-da1a984c64db.png) |
+| Kasra      | ![shaddah with kasrah uthmani](https://user-images.githubusercontent.com/5665498/38121523-d4891f18-339d-11e8-914e-c1ae08acb0e0.png)      |   ![shaddah with kasrah](https://user-images.githubusercontent.com/5665498/38121525-d4ac9506-339d-11e8-882a-9f2b09ccc089.png)|
 
-Thank you so much for point out to this. Since I'm a native Arabic speaker I can confirm this is not actually a mistake it is a different way to represent kasra. The way in the Musahafs is to put both the kasra and the shadda below the letter and that's the way most non-native Arabic speaker know it. There is a different way to do it which is used in that font, which is to put the kasra and the shadda above the letter and to differentiate between kasra and fataha is to put the kasra below the shadda while fataha is above the shadda. It is not well known among non-native speaker and it makes a lot of confusion. We will try to use a different font that matches the way the Musahaf is doing it inshaa'Allah. 
+We will try to use a different font that matches the way the Musahaf is doing it inshaa'Allah. But I think it is a very good opportunity to learn about this new technique Arabs use for drawing fataha and kasra.
 
 I labeled the difference between fataha and kasra with shadda in the screenshot attached.
 
